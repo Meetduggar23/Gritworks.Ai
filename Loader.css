@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #f9fafb;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+/* LOADER */
+#loader {
+    text-align: center;
+    transition: opacity 0.35s ease;
+}
+
+/* LOGO */
+.loader-logo {
+    width: 80px;
+    z-index: 2;
+
+    animation: pulse 1.4s infinite ease-in-out,
+               float 2.4s infinite ease-in-out;
+
+    filter: drop-shadow(0 0 8px rgba(0,0,0,0.1));
+}
+
+/* LOGO ANIMATIONS */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0); }
+}
+
+/* WRAPPER */
+.logo-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* ORBIT */
+.orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 120px;
+    height: 120px;
+    transform: translate(-50%, -50%);
+    animation: rotate 3s linear infinite;
+}
+
+/* DOTS */
+.dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+
+    animation: glow 1.5s infinite alternate;
+}
+
+/* COLORS */
+.green {
+    background: #2f7f7a;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.orange {
+    background: #e39a3b;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.purple {
+    background: #7b5c6b;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+}
+
+/* DOT GLOW */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px currentColor; }
+    100% { box-shadow: 0 0 12px currentColor; }
+}
+
+/* ROTATION */
+@keyframes rotate {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+
+}
+
+/* TEXT */
+#loader p {
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+
+    animation: fadeText 2s infinite;
+}
+
+/* TEXT FADE */
+@keyframes fadeText {
+    0%, 100% { opacity: 0.5; }
+    50% { opacity: 1; }
+}

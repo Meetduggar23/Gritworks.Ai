@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <meta http-equiv="refresh" content="0; url=GritWorks/Gritworks.html"> -->
+    <title>Loading GritWorks...</title>
+
+    <link rel="stylesheet" href="Loader.css">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="logo-wrapper">
+            <img src="Images/logo.png" class="loader-logo">
+
+            <!-- Animated dots -->
+            <div class="orbit">
+                <span class="dot green"></span>
+                <span class="dot orange"></span>
+                <span class="dot purple"></span>
+            </div>
+        </div>
+
+        <p></p>
+    </div>
+
+</body>
+<script>
+    const loader = document.getElementById("loader");
+    const loaderTarget = sessionStorage.getItem("loaderTarget") || "GritWorks/Gritworks.html";
+
+    setTimeout(() => {
+        loader.style.opacity = "0";
+
+        setTimeout(() => {
+            // One-time pass: cleared when Gritworks loads, so every reload shows this loader again.
+            sessionStorage.setItem("loaderGate", "ok");
+            sessionStorage.setItem("visited", "true");
+            sessionStorage.removeItem("loaderTarget");
+            window.location.href = loaderTarget;
+        }, 350); // wait for fade
+    }, 700); // visible time
+</script>
+
+</html>

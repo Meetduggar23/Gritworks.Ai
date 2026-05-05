@@ -1,0 +1,1298 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GritMold AI </title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- LOTTIE (EASIEST + BEST QUALITY) -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Gritworks.css">
+
+    <script>
+        (function () {
+            if (sessionStorage.getItem("loaderGate") !== "ok") {
+                window.location.replace("../index.html");
+                return;
+            }
+            sessionStorage.removeItem("loaderGate");
+        })();
+    </script>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <!-- LEFT -->
+        <div class="left">
+
+            <a href="#home" class="logo">
+                <img src="../Images/logo.png" alt="logo">
+                <div class="logo-text">
+                    <span class="top">Grit</span>
+                    <span class="bottom">Works</span>
+                </div>
+            </a>
+        </div>
+
+
+
+        <!-- CENTER NAV -->
+        <nav class="navbar">
+
+            <!-- <div class="nav-item">
+                <a href="#about">About</a>
+                <div class="dropdown">
+                    <a href="#">Company</a>
+                    <a href="#">Team</a>
+                </div>
+            </div> -->
+
+            <div class="nav-item">
+                <a href="#solution">Solutions</a>
+            </div>
+
+            <div class="nav-item">
+                <a href="#platform">Platform</a>
+            </div>
+
+            <div class="nav-item">
+                <a href="#data-types">Data Types</a>
+                <div class="dropdown">
+                    <a href="#documents">Documents</a>
+                    <a href="#images">Images</a>
+                    <a href="#audio-transcripts">Audio and transcripts</a>
+                    <a href="#structured-outputs">Structured outputs</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="#use-cases">Use Cases</a>
+            </div>
+            <div class="nav-item">
+                <a href="#industry">Industries</a>
+                <div class="dropdown">
+                    <a href="#industry-financial">Financial services</a>
+                    <a href="#industry-insurance">Insurance</a>
+                    <a href="#industry-healthcare">Healthcare</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="#security">Security</a>
+            </div>            <div class="nav-item">
+                <a href="blog.html">Blog</a>
+            </div>
+
+            <div class="nav-item">
+                <a href="#footer">Contact</a>
+            </div>
+        </nav>
+
+        <!-- RIGHT -->
+        <div class="right">
+            <button class="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+            </button>
+            <a href="https://gritworks.ai/book" class="demo-btn">Book Demo <i class="fa-solid fa-arrow-right"
+                    aria-hidden="true"></i></a>
+        </div>
+
+    </header>
+    <div class="nav-backdrop"></div>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="page active">
+        <!-- TOP DECORATION -->
+        <div class="hero-decoration top">
+            <svg viewBox="0 0 1000 300" preserveAspectRatio="none">
+                <g class="nodes-group">
+                    <path d="M100,50 L250,120 L400,80 L550,150 L700,100 L850,180" class="node-line" />
+                    <path d="M50,150 L200,80 L350,180 L500,100 L650,200 L800,120 L950,250" class="node-line" />
+                    <path d="M150,250 L300,150 L450,220 L600,120 L750,250 L900,150" class="node-line" />
+                    <path d="M0,100 L150,50 L300,200 L450,50 L600,180 L750,30 L900,220 L1000,100" class="node-line" />
+
+                    <circle cx="100" cy="50" r="3" class="node-point" />
+                    <circle cx="250" cy="120" r="4" class="node-point" />
+                    <circle cx="400" cy="80" r="3" class="node-point" />
+                    <circle cx="550" cy="150" r="5" class="node-point" />
+                    <circle cx="700" cy="100" r="3" class="node-point" />
+                    <circle cx="850" cy="180" r="4" class="node-point" />
+                    <circle cx="50" cy="150" r="3" class="node-point" />
+                    <circle cx="200" cy="80" r="5" class="node-point" />
+                    <circle cx="350" cy="180" r="3" class="node-point" />
+                    <circle cx="500" cy="100" r="4" class="node-point" />
+                    <circle cx="650" cy="200" r="3" class="node-point" />
+                    <circle cx="800" cy="120" r="5" class="node-point" />
+                    <circle cx="950" cy="250" r="3" class="node-point" />
+                    <circle cx="150" cy="250" r="4" class="node-point" />
+                    <circle cx="300" cy="150" r="3" class="node-point" />
+                    <circle cx="450" cy="220" r="4" class="node-point" />
+                    <circle cx="600" cy="120" r="3" class="node-point" />
+                    <circle cx="750" cy="250" r="5" class="node-point" />
+                    <circle cx="900" cy="150" r="3" class="node-point" />
+                </g>
+            </svg>
+        </div>
+        <div class="container hero">
+
+            <!-- Eyebrow -->
+            <div class="eyebrow">
+                Sanitized Data for Secure AI Development
+            </div>
+
+            <!-- Heading -->
+            <h1 class="hero-title">
+                Enterprise Data Access <br>
+                and Provisioning For <span class="highlight">AI</span> <br>
+                <span class="highlight">and Analytics</span>
+            </h1>
+
+            <!-- Sub text -->
+            <p class="hero-sub">
+                GritMold helps enterprises access safe, usable data for AI and analytics by
+                sanitizing existing data, generating synthetic data when data is missing,
+                and creating realistic datasets that capture edge cases and enterprise-specific complexity.
+            </p>
+
+            <!-- Trust line -->
+            <p class="hero-trust">
+                Built for regulated environments in financial services, insurance, and healthcare.
+                Your data stays in your environment.
+            </p>
+
+            <div class="hero-buttons ">
+                <a href="https://gritworks.ai/book" class="btn">REQUEST DEMO <i class="fa-solid fa-arrow-right"
+                        aria-hidden="true"></i></a>
+                <a href="#platform" class="btn-outline">SEE HOW IT WORKS </a>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="problem" class="problem">
+
+        <div class="problem-container">
+
+            <svg class="curve-lines" viewBox="0 0 1200 800" preserveAspectRatio="none">
+
+                <defs>
+                    <linearGradient id="lineGradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#f97316" />
+                        <stop offset="50%" stop-color="#8b5cf6" />
+                        <stop offset="100%" stop-color="#22c55e" />
+                    </linearGradient>
+
+                    <filter id="softGlow">
+                        <feGaussianBlur stdDeviation="1.5" />
+                    </filter>
+                </defs>
+
+                <!-- LINE 1 -->
+                <path d="M-100 720 
+           C 200 500, 500 550, 900 250 
+           S 1300 50, 1500 -50" stroke="url(#lineGradient)" stroke-width="3" fill="none" filter="url(#softGlow)" />
+
+                <!-- LINE 2 -->
+                <path d="M-100 760 
+           C 250 550, 550 600, 950 300 
+           S 1300 120, 1500 20" stroke="url(#lineGradient)" stroke-width="3" opacity="0.7" fill="none"
+                    filter="url(#softGlow)" />
+
+                <!-- LINE 3 -->
+                <path d="M-100 800 
+           C 300 600, 600 650, 1000 350 
+           S 1300 200, 1500 100" stroke="url(#lineGradient)" stroke-width="3" opacity="0.5" fill="none"
+                    filter="url(#softGlow)" />
+
+            </svg>
+            <div class="problem-copy">
+                <!-- LABEL -->
+                <p class="problem-tag">
+                    THE DATA ACCESS PROBLEM IN ENTERPRISE AI
+                </p>
+
+                <!-- HEADING -->
+                <h2 class="problem-title">
+                    The teams building <span class="problem-accent">AI</span> often can't
+                    access the data they need.
+                </h2>
+
+                <!-- BODY -->
+                <p class="problem-desc">
+                    Enterprises in financial services, insurance, and healthcare sit on vast amounts of valuable
+                    unstructured data  -  documents, forms, records, statements, images, and transcripts. It is exactly
+                    the data AI and analytics teams need to build, test, evaluate, and improve real-world systems.
+                </p>
+
+                <p class="problem-desc problem-emphasis">
+                    But most of it is difficult to use.
+                </p>
+
+                <p class="problem-desc">
+                    Real enterprise data contains PII, PHI, and other sensitive information. It cannot be freely shared
+                    across teams, sent to vendors, or moved into development and test environments without introducing
+                    privacy, security, and regulatory risk.
+                </p>
+
+                <p class="problem-desc">
+                    The result is predictable: AI teams work with weak sample data, QA teams miss real-world conditions,
+                    analytics teams wait on access, and deployment timelines slow down.
+                </p>
+
+            </div>
+            <!-- CARDS -->
+            <div class="problem-cards">
+
+                <div class="problem-card">
+                    <i class="fa-solid fa-lock"></i>
+                    <div>
+                        <h4>Sensitive data is hard to access</h4>
+                        <p>Production data is restricted by privacy, security, and internal governance requirements.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <i class="fa-solid fa-database"></i>
+                    <div>
+                        <h4>Test data is rarely realistic</h4>
+                        <p>Mock and template datasets fail to reflect the variability, messiness, and edge cases of
+                            real operations.</p>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <i class="fa-solid fa-hourglass-half"></i>
+                    <div>
+                        <h4>Approvals slow everything down</h4>
+                        <p>Teams lose time waiting for extracts, masking, reviews, and manual workarounds before
+                            they can move.</p>
+                    </div>
+                </div>
+
+                <div class="problem-card">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                    <div>
+                        <h4>AI systems break on real-world inputs</h4>
+                        <p>Models and workflows that look good in controlled environments often fail in production
+                            complexity.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BACKGROUND EFFECT -->
+        <div class="problem-bg-left"></div>
+        <div class="problem-bg-right"></div>
+
+
+
+
+    </section>
+
+
+
+    <div class="why">
+
+        <!-- LEFT SIDE -->
+        <div class="user-bubble left bubble-1">
+            <img src="../Images/user1.png" alt="">
+            <span>Why not use masked data?</span>
+            <span class="bubble-popup">Ask question to Grit</span>
+        </div>
+
+        <div class="user-bubble left bubble-3">
+            <img src="../Images/user3.png" alt="">
+            <span>Why is manual QA so slow?</span>
+            <span class="bubble-popup">Need help? Ask Grit Agent </span>
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="user-bubble right bubble-2">
+            <img src="../Images/user2.png" alt="">
+            <span>What's wrong with mock data?</span>
+            <span class="bubble-popup">Talk to Grit Agent Anytime</span>
+        </div>
+
+        <div class="user-bubble right bubble-4">
+            <img src="../Images/user4.png" alt="">
+            <span>What's the real problem?</span>
+            <span class="bubble-popup">Get instant answers from Grit Agent</span>
+        </div>
+
+        <!-- CENTER BLOCK -->
+        <div class="why-container">
+            <div class="why-left why-content reveal">
+
+                <div class="mac-window">
+
+                    <div class="mac-header">
+                        <div class="dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <p class="mac-title">Why Existing Approaches Fall Short</p>
+                    </div>
+
+                    <div class="mac-body-pro">
+
+                        <div class="sidebar">
+                            <p class="active">Masked Data</p>
+                            <p>Mock Data</p>
+                            <p>Manual QA</p>
+                        </div>
+
+                        <div class="content">
+
+                            <h2>Why masking, mock data, and manual QA are not enough?</h2>
+
+                            <div class="content-block">
+                                <h3>Masked production data</h3>
+                                <ul>
+                                    <li>Still carries governance overhead</li>
+                                    <li>Often delayed by approvals</li>
+                                    <li>Hard to share broadly across teams and partners</li>
+                                </ul>
+                            </div>
+
+                            <div class="content-block">
+                                <h3>Mock or template data</h3>
+                                <ul>
+                                    <li>Too clean and predictable</li>
+                                    <li>Poor coverage of edge cases</li>
+                                    <li>Does not reflect real enterprise workflows</li>
+                                </ul>
+                            </div>
+
+                            <div class="content-block">
+                                <h3>Manual test data creation</h3>
+                                <ul>
+                                    <li>Slow and expensive</li>
+                                    <li>Difficult to scale</li>
+                                    <li>Inconsistent across use cases and teams</li>
+                                </ul>
+                            </div>
+
+                            <p class="mac-close">
+                                GritMold gives enterprises a more practical path: safe, realistic data provisioned
+                                for the work teams actually need to do.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+    <!-- ================= SECTIONS ================= -->
+
+
+    <section class="solution" id="solution">
+
+        <div class="solution-container">
+
+            <!-- TOP ROW -->
+            <div class="solution-top-row">
+
+                <!-- LEFT -->
+                <div class="solution-left">
+                    <p class="solution-tag reveal">THE GRITMOLD APPROACH</p>
+
+                    <h2 class="solution-title reveal">
+                        Meet <span class="solution-accent">teams</span> where they <span
+                            class="solution-accent">are</span>
+                    </h2>
+
+                    <p class="solution-desc reveal">
+                        GritMold solves the broader enterprise problem of data access and provisioning for AI and
+                        analytics.
+                        Depending on the state of your data, teams can take one of three paths:
+                    </p>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="solution-right">
+                    <div class="solution-card reveal">
+
+                        <div class="solution-box">
+                            <h3><i class="fa-solid fa-chevron-right"></i> Existing Data</h3>
+                            <p>Detect -> Sanitize -> Replace sensitive fields</p>
+                        </div>
+
+                        <div class="solution-box">
+                            <h3><i class="fa-solid fa-chevron-right"></i> No Data</h3>
+                            <p>Generate synthetic datasets from scratch</p>
+                        </div>
+
+                        <div class="solution-box">
+                            <h3><i class="fa-solid fa-chevron-right"></i> More Coverage</h3>
+                            <p>Expand scenarios, edge cases & variability</p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- BOTTOM -->
+            <div class="solution-bottom-row">
+
+                <div class="solution-item reveal">
+                    <h4><i class="fa-solid fa-circle-dot"></i> If you already have data</h4>
+                    <p>
+                        GritMold runs in your environment, detects sensitive information across digital and scanned
+                        documents,
+                        sanitizes the data, and optionally replaces fields with realistic synthetic values.
+                    </p>
+                </div>
+
+                <div class="solution-item reveal">
+                    <h4><i class="fa-solid fa-circle-dot"></i> If you do not have usable data</h4>
+                    <p>
+                        GritMold generates realistic synthetic data from scratch  -  including enterprise documents,
+                        images, and related assets  -  with the variability needed for training and testing.
+                    </p>
+                </div>
+
+                <div class="solution-item reveal">
+                    <h4><i class="fa-solid fa-circle-dot"></i> If you need broader coverage</h4>
+                    <p>
+                        GritMold uses sanitized data to generate realistic datasets with enterprise patterns,
+                        rare scenarios, degraded inputs, and operational edge cases.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- CLOSE -->
+            <div class="solution-close">
+                <i class="fas fa-circle-check"></i>
+                <strong>However teams start, the outcome is the same:</strong><br>
+                Safe, production-grade data for AI and analytics work without depending on unrestricted access to
+                real customer information.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FONT AWESOME -->
+
+    <section class="quality-section">
+        <div class="quality-content">
+            <span class="badge">100% SYNTHETIC DATA</span>
+
+            <h2>Experience True <span>Quality</span></h2>
+
+            <p class="subtitle">
+                These are completely synthetic identity documents generated by GritMold.
+                No real personal information. Perfect for testing and AI training.
+            </p>
+        </div>
+
+        <div class="slider-container" id="sliderContainer">
+
+            <!-- SLIDER -->
+            <div class="cards" id="slider">
+                <!-- CLEAN 12 CARDS REQUIRMENT: Reordered to start with PAN cards -->
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/pancard1.png" class="card-img" onclick="openModal(this.src)"
+                            alt="PAN Card 1">
+                    </div>
+                    <div class="card-info"><span class="tag">Tax Document</span>
+                        <p>PAN Card (India)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/pancard2.png" class="card-img" onclick="openModal(this.src)"
+                            alt="PAN Card 2">
+                    </div>
+                    <div class="card-info"><span class="tag">Tax Document</span>
+                        <p>PAN Card (Variant B)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/pancard3.png" class="card-img" onclick="openModal(this.src)"
+                            alt="PAN Card 3">
+                    </div>
+                    <div class="card-info"><span class="tag">Tax Document</span>
+                        <p>PAN Card (Variant C)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/pancard4.png" class="card-img" onclick="openModal(this.src)"
+                            alt="PAN Card 4">
+                    </div>
+                    <div class="card-info"><span class="tag">Tax Document</span>
+                        <p>PAN Card (Variant D)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/aadhar5.png" class="card-img" onclick="openModal(this.src)"
+                            alt="Aadhaar Card">
+                    </div>
+                    <div class="card-info"><span class="tag">ID Document</span>
+                        <p>Aadhaar Card (India)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/birth-certificate8.png" class="card-img" onclick="openModal(this.src)"
+                            alt="Birth Certificate">
+                    </div>
+                    <div class="card-info"><span class="tag">Vital Record</span>
+                        <p>Birth Certificate</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/california-driver-license7.png" class="card-img"
+                            onclick="openModal(this.src)" alt="Driver License">
+                    </div>
+                    <div class="card-info"><span class="tag">ID Document</span>
+                        <p>Driver License (CA)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/cms1500-bad-handwriting.jpg" class="card-img" onclick="openModal(this.src)"
+                            alt="CMS-1500">
+                    </div>
+                    <div class="card-info"><span class="tag">Medical Record</span>
+                        <p>CMS-1500 Form</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/cms1500-stain2.jpg" class="card-img" onclick="openModal(this.src)"
+                            alt="CMS-1500 Stained">
+                    </div>
+                    <div class="card-info"><span class="tag">Medical Record</span>
+                        <p>CMS-1500 (Stained)</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/social-security-card8.png" class="card-img" onclick="openModal(this.src)"
+                            alt="SSN Card">
+                    </div>
+                    <div class="card-info"><span class="tag">ID Document</span>
+                        <p>Social Security Card</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/us-passport-card7png.png" class="card-img" onclick="openModal(this.src)"
+                            alt="US Passport Card">
+                    </div>
+                    <div class="card-info"><span class="tag">Travel ID</span>
+                        <p>US Passport Card</p>
+                    </div>
+                </div>
+
+                <div class="mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-img-wrapper">
+                        <img src="../Images/us-passport6.png" class="card-img" onclick="openModal(this.src)"
+                            alt="US Passport">
+                    </div>
+                    <div class="card-info"><span class="tag">Travel ID</span>
+                        <p>US Passport</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OVERLAPPING ARROWS (Moved outside the bounding box) -->
+            <button class="arrow-overlay left" onclick="slideLeft()"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="arrow-overlay right" onclick="slideRight()"><i
+                    class="fa-solid fa-chevron-right"></i></button>
+
+        </div>
+
+        <!-- LIGHTBOX MODAL ENLARGEMENT -->
+        <div id="imageModal" class="image-modal" onclick="closeModal()">
+            <span class="close-modal">&times;</span>
+            <img class="modal-content" id="modalImg">
+        </div>
+
+    </section>
+
+    <!-- ================= VIDEO SECTION ================= -->
+    <section class="video-section">
+        <div class="quality-content">
+            <span class="badge" style="border-color: #a855f7; color: #a855f7;">LIVE IMAGES</span>
+
+            <h2>Dynamic <span>Synthetic Live Images</span></h2>
+
+            <p class="subtitle">
+                Watch synthetic identity images in action. Realistic movement, blinking, and natural
+                variations - completely artificial.
+            </p>
+        </div>
+
+        <div class="slider-container" id="videoSliderContainer">
+            <div class="cards video-cards" id="videoSlider">
+
+                <div class="video-card mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-video-wrapper">
+                        <video src="../videos/video-1.mp4" controls autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+
+                <div class="video-card mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-video-wrapper">
+                        <video src="../videos/video-2.mp4" controls autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+
+                <div class="video-card mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-video-wrapper">
+                        <video src="../videos/video-3.mp4" controls autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+
+                <div class="video-card mac-card">
+                    <div class="mac-header">
+                        <div class="dots"><span class="dot red"></span><span class="dot yellow"></span><span
+                                class="dot green"></span></div>
+                        <i class="fa-solid fa-ellipsis-vertical menu-icon"></i>
+                    </div>
+                    <div class="card-video-wrapper">
+                        <video src="../videos/video-4.mp4" controls autoplay loop muted playsinline></video>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="arrow-overlay left" onclick="videoSlideLeft()"><i
+                    class="fa-solid fa-chevron-left"></i></button>
+            <button class="arrow-overlay right" onclick="videoSlideRight()"><i
+                    class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- OTHER SECTIONS -->
+    <!-- ================= PLATFORM SECTION ================= -->
+    <section id="platform" class="platform-section">
+        <div class="platform-container">
+
+            <!-- PLATFORM VISUAL SHELL -->
+            <div class="platform-shell">
+
+                <!-- PLATFORM INTRO -->
+                <div class="platform-intro reveal">
+                    <p class="platform-tag">THE GRITMOLD PLATFORM</p>
+                    <h2 class="platform-title">A platform for <span class="platform-accent">sanitized</span> and <span
+                            class="platform-accent">synthetic data provisioning</span></h2>
+                    <p class="platform-desc">
+                        GritMold is a data provisioning layer for enterprises building AI systems in regulated
+                        environments. It helps teams create, transform, and deliver realistic datasets for
+                        development, testing, evaluation, analytics, and secure sharing.
+                    </p>
+                </div>
+
+                <!-- PLATFORM STEPS HEADER -->
+                <div class="platform-steps-head reveal">
+                    <span class="platform-line"></span>
+                    <p>How it works</p>
+                </div>
+
+                <!-- PLATFORM STEPS -->
+                <div class="platform-steps">
+                    <div class="platform-step">
+                        <span class="platform-step-number">1.</span>
+                        <div class="platform-step-content">
+                            <h3>Start with your reality</h3>
+                            <p>
+                                Use existing sensitive data, start from scratch, or combine both approaches
+                                depending on your workflow.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="platform-step">
+                        <span class="platform-step-number">2.</span>
+                        <div class="platform-step-content">
+                            <h3>Sanitize or generate</h3>
+                            <p>
+                                Detect and redact sensitive information in existing assets, or generate realistic
+                                synthetic data tailored to your document types and business scenarios.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="platform-step">
+                        <span class="platform-step-number">3.</span>
+                        <div class="platform-step-content">
+                            <h3>Expand coverage</h3>
+                            <p>
+                                Create edge cases, degraded inputs, fraud scenarios, inconsistencies, and
+                                enterprise-specific variations that real datasets often miss.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="platform-step">
+                        <span class="platform-step-number">4.</span>
+                        <div class="platform-step-content">
+                            <h3>Add structure</h3>
+                            <p>
+                                Produce machine-readable outputs such as extracted fields, metadata, and ground
+                                truth annotations for downstream AI and analytics pipelines.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="platform-step">
+                        <span class="platform-step-number">5.</span>
+                        <div class="platform-step-content">
+                            <h3>Put safe data to work</h3>
+                            <p>
+                                Use the resulting datasets for development, validation, testing, benchmarking,
+                                sharing, and deployment readiness.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= DATA TYPES SECTION ================= -->
+    <section id="data-types" class="data-types-section">
+        <div class="data-types-container">
+
+            <!-- DATA TYPES INTRO -->
+            <div class="data-types-intro reveal">
+                <p class="data-types-tag">DATA TYPES</p>
+                <h2 class="data-types-title">Built for <span class="data-types-accent">real enterprise workflows</span>,
+                    not just sample files</h2>
+                <p class="data-types-desc">
+                    GritMold provisions realistic datasets across the formats enterprises rely on most, so
+                    teams can test workflows end to end rather than in isolation.
+                </p>
+            </div>
+
+            <!-- DATA TYPES CARDS -->
+            <div class="data-types-grid">
+                <article id="documents" class="data-types-card reveal">
+                    <div class="data-types-icon">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+                    <h3>Documents</h3>
+                    <p>
+                        Bank statements, onboarding packets, claims documents, invoices, IDs, forms,
+                        medical records, loan files, and enterprise-specific document types.
+                    </p>
+                </article>
+
+                <article id="images" class="data-types-card reveal">
+                    <div class="data-types-icon">
+                        <i class="fa-solid fa-image"></i>
+                    </div>
+                    <h3>Images</h3>
+                    <p>
+                        Scans, photos, signatures, handwritten fields, low-quality captures, blur, glare, skew,
+                        compression artifacts, and layout variation.
+                    </p>
+                </article>
+
+                <article id="audio-transcripts" class="data-types-card reveal">
+                    <div class="data-types-icon">
+                        <i class="fa-solid fa-headphones"></i>
+                    </div>
+                    <h3>Audio and transcripts</h3>
+                    <p>
+                        Customer interactions, call-center scenarios, noisy recordings, multilingual
+                        conversations, and matched transcripts.
+                    </p>
+                </article>
+
+                <article id="structured-outputs" class="data-types-card reveal">
+                    <div class="data-types-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Structured outputs</h3>
+                    <p>
+                        JSON ground truth, extracted fields, metadata, labels, and annotations for training,
+                        validation, and evaluation pipelines.
+                    </p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= USE CASES SECTION ================= -->
+    <section id="use-cases" class="use-cases-section">
+        <div class="use-cases-container">
+
+            <div class="use-cases-intro reveal">
+                <p class="use-cases-tag">USE CASES</p>
+                <h2 class="use-cases-title">Where <span class="use-cases-accent">Enterprise teams</span> use GritMold
+                </h2>
+            </div>
+
+            <div class="use-cases-layout">
+                <article class="use-case-panel use-case-primary reveal">
+                    <div class="use-case-index">01</div>
+                    <div class="use-case-heading">
+                        <span class="use-case-marker"></span>
+                        <h3>AI and data science teams</h3>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Train and evaluate document AI systems</li>
+                        <li>Benchmark OCR, extraction, and classification pipelines</li>
+                        <li>Improve model coverage with edge cases and anomalies</li>
+                        <li>Build safer datasets for experimentation and analysis</li>
+                    </ul>
+                </article>
+
+                <article class="use-case-panel use-case-secondary reveal">
+                    <div class="use-case-index">02</div>
+                    <div class="use-case-heading">
+                        <span class="use-case-marker"></span>
+                        <h3>Quality engineering and platform teams</h3>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Validate workflows before production rollout</li>
+                        <li>Stress-test automation against realistic variability</li>
+                        <li>Create privacy-safe QA and UAT environments</li>
+                        <li>Support regression testing for AI-driven systems</li>
+                    </ul>
+                </article>
+
+                <article class="use-case-panel use-case-tertiary reveal">
+                    <div class="use-case-index">03</div>
+                    <div class="use-case-heading">
+                        <span class="use-case-marker"></span>
+                        <h3>Analytics, risk, and operations teams</h3>
+                    </div>
+                    <ul class="use-case-list">
+                        <li>Access usable data without waiting on production access</li>
+                        <li>Share safe datasets across internal teams and partners</li>
+                        <li>Simulate policy, fraud, and exception scenarios</li>
+                        <li>Reduce dependence on live sensitive data for validation work</li>
+                    </ul>
+                </article>
+            </div>
+
+        </div>
+    </section>
+    <!-- ================= INDUSTRY SECTION ================= -->
+    <section id="industry" class="industry-section">
+        <div class="industry-container">
+            <div class="industry-intro reveal">
+                <p class="industry-tag">BUILT FOR REGULATED INDUSTRIES</p>
+                <h2 class="industry-title">Designed for <span class="industry-accent">Financial Services, Insurance, and
+                        Healthcare</span></h2>
+            </div>
+
+            <div class="industry-showcase reveal">
+                <div class="industry-nav" role="tablist" aria-label="Industries">
+                    <button id="industry-financial" class="industry-tab active" type="button" data-industry="financial" role="tab"
+                        aria-selected="true">
+                        <span class="industry-tab-icon"><i class="fa-solid fa-building-columns"></i></span>
+                        <span class="industry-tab-copy">
+                            <span class="industry-tab-label">01</span>
+                            <strong>Financial services</strong>
+                        </span>
+                    </button>
+
+                    <button id="industry-insurance" class="industry-tab" type="button" data-industry="insurance" role="tab"
+                        aria-selected="false">
+                        <span class="industry-tab-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <span class="industry-tab-copy">
+                            <span class="industry-tab-label">02</span>
+                            <strong>Insurance</strong>
+                        </span>
+                    </button>
+
+                    <button id="industry-healthcare" class="industry-tab" type="button" data-industry="healthcare" role="tab"
+                        aria-selected="false">
+                        <span class="industry-tab-icon"><i class="fa-solid fa-heart-pulse"></i></span>
+                        <span class="industry-tab-copy">
+                            <span class="industry-tab-label">03</span>
+                            <strong>Healthcare</strong>
+                        </span>
+                    </button>
+                </div>
+
+                <div class="industry-panel">
+                    <div class="industry-panel-header">
+                        <div class="industry-panel-icon" id="industryPanelIcon">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <div>
+                            <p class="industry-panel-kicker">Industry Focus</p>
+                            <h3 id="industryPanelTitle">Financial services</h3>
+                        </div>
+                    </div>
+
+                    <p class="industry-panel-text" id="industryPanelText">
+                        Support onboarding, KYC, loan processing, fraud review, statements, identity
+                        verification, and document-heavy operations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= WHY GRITMOLD SECTION ================= -->
+    <section id="why-gritmold" class="why-gritmold-section">
+        <div class="why-gritmold-container">
+            <div class="why-gritmold-shell">
+                <div class="why-gritmold-window-dots" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <div class="why-gritmold-intro reveal">
+                    <p class="why-gritmold-tag">WHY GRITMOLD</p>
+                    <h2 class="why-gritmold-title">"Built for the way <span class="why-gritmold-accent"><em>enterprises
+                            actually work with data</em>"</span></h2>
+                </div>
+
+                <div class="why-gritmold-grid">
+                    <article class="why-gritmold-card reveal">
+                        <h3>Your data stays in your environment</h3>
+                        <p>Deploy on-prem, in private cloud, or in air-gapped environments. Sensitive data does not need
+                            to leave your control.</p>
+                    </article>
+
+                    <article class="why-gritmold-card reveal">
+                        <h3>Sanitized and synthetic, not one or the other</h3>
+                        <p>Start with the data you have, generate the data you need, or use both together depending on
+                            the workflow.</p>
+                    </article>
+
+                    <article class="why-gritmold-card reveal">
+                        <h3>Realistic enough for production-facing work</h3>
+                        <p>Outputs reflect document structure, field relationships, formatting logic, and the
+                            variability real systems must handle.</p>
+                    </article>
+
+                    <article class="why-gritmold-card reveal">
+                        <h3>Edge cases built in</h3>
+                        <p>Generate degraded, adversarial, incomplete, or anomalous inputs that help teams test beyond
+                            the happy path.</p>
+                    </article>
+
+                    <article class="why-gritmold-card reveal">
+                        <h3>Structured for downstream use</h3>
+                        <p>Ground truth, metadata, and labels make datasets usable across training, validation, QA, and
+                            analytics pipelines.</p>
+                    </article>
+
+                    <article class="why-gritmold-card reveal">
+                        <h3>Designed for regulated environments</h3>
+                        <p>Built for industries where privacy, governance, and operational control are non-negotiable.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= COMPLIANCE AND CONTROLS SECTION ================= -->
+    <section id="security" class="compliance-section">
+        <div class="compliance-container">
+            <div class="compliance-intro reveal">
+                <p class="compliance-tag">COMPLIANCE AND CONTROLS</p>
+                <h2 class="compliance-title">Built for <span class="compliance-accent">privacy-safe data use</span> in
+                    regulated environments</h2>
+                <p class="compliance-body">
+                    GritMold helps enterprises reduce dependence on unrestricted production data in AI
+                    and analytics workflows. By sanitizing sensitive data and generating realistic
+                    synthetic alternatives, teams can move faster while aligning with internal privacy,
+                    security, and governance requirements.
+                </p>
+            </div>
+
+            <div class="compliance-layout">
+                <div class="compliance-points reveal">
+                    <p class="compliance-points-label">Trust Points</p>
+                    <ul class="compliance-list">
+                        <li><i class="fa-solid fa-shield-halved"></i><span>Sensitive data can be sanitized before
+                                use</span></li>
+                        <li><i class="fa-solid fa-database"></i><span>Synthetic assets avoid direct dependence on real
+                                personal information</span></li>
+                        <li><i class="fa-solid fa-lock"></i><span>Supports governed deployment models and secure
+                                environments</span></li>
+                        <li><i class="fa-solid fa-share-nodes"></i><span>Enables safer QA, validation, analytics, and
+                                data sharing workflows</span></li>
+                    </ul>
+                </div>
+
+                <div class="compliance-note-card reveal">
+                    <p class="compliance-note-label compliance-note-required">Note</p>
+                    <p class="compliance-note">
+                        Final compliance treatment depends on your deployment model, use case, and
+                        internal policies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= FINAL CTA SECTION ================= -->
+    <section id="final-cta" class="final-cta-section">
+        <div class="final-cta-container reveal">
+            <p class="final-cta-tag">FINAL CTA</p>
+            <h2 class="final-cta-title">Access the data you need. <span class="final-cta-accent">Provision the data you
+                    do not.</span></h2>
+            <p class="final-cta-subtitle">
+                Sanitize existing data, generate synthetic data, and give AI and analytics teams safe,
+                realistic datasets for enterprise work.
+            </p>
+
+            <div class="final-cta-actions">
+                <a href="https://gritworks.ai/book" class="final-cta-primary">Request a Demo <i
+                        class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                <a href="https://gritworks.ai/book" class="final-cta-secondary">Talk to Us About Your Workflow</a>
+            </div>
+
+            <p class="final-cta-microcopy">
+                For AI, data science, analytics, quality engineering, and platform teams in regulated
+                industries.
+            </p>
+        </div>
+    </section>
+    <!-- ================= FOOTER ================= -->
+    <footer id="footer" class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <img src="../Images/logo.png" alt="Gritworks logo">
+                        <div class="footer-logo-text">
+                            <span>Grit</span>
+                            <span>Works</span>
+                        </div>
+                    </a>
+                    <p class="footer-copy">
+                        Secure enterprise data access, sanitization, and synthetic data provisioning for AI and
+                        analytics teams.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Explore</h4>
+                        <a href="#solution">Solutions</a>
+                        <a href="#platform">Platform</a>
+                        <a href="#data-types">Data Types</a>
+                        <a href="#security">Security</a>
+                        <a href="blog.html">Blog</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="terms-of-service.html">Terms of Service</a>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <a href="mailto:contact@gritworks.ai">contact@gritworks.ai</a>
+                        <a href="tel:+919844285611">+91 98442 85611</a>
+                        <p>No 006, Sai Paradise, 4th Cross, 1st A Main, Venkategowda Layout, Hebbal Kempapura, Bangalore
+                            - 560024</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Gritworks Technology Private Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= CHAT WIDGET ================= -->
+    <div class="chat-widget" id="chatWidget">
+        <!-- NOTIFICATION TOOLTIP -->
+        <div class="chat-tooltip" id="chatTooltip">
+            Ask Grit Agent <span style="font-size: 16px;">!</span>
+            <button class="tooltip-close" onclick="dismissTooltip(event)">x</button>
+        </div>
+
+        <!-- TRIGGER -->
+        <button class="chat-trigger" id="chatTrigger" onclick="toggleChat()">
+            <i class="fa-solid fa-robot"></i>
+            <span class="notification-dot"></span>
+        </button>
+
+        <!-- CHAT WINDOW -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot">
+                <!-- HEADER -->
+                <div class="chat-header">
+                    <div class="chat-header-info">
+                        <img src="../Images/logo.png" alt="bot logo">
+                        <div>
+                            <h4>Grit Agent</h4>
+                            <span class="status-indicator">Online</span>
+                        </div>
+                    </div>
+                    <div class="chat-header-actions">
+                        <button class="clear-btn" onclick="clearChat()" title="Clear Chat">
+                            <i class="fa-solid fa-rotate-left"></i>
+                        </button>
+                        <button class="close-btn" onclick="toggleChat()">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TOP SUGGESTIONS (SCROLLABLE) -->
+                <div class="chat-suggestions" id="chatSuggestions">
+                    <div class="suggestion-header">Suggestions</div>
+                    <div class="questions">
+                        <button onclick="ask(0)">Why not use masked data?</button>
+                        <button onclick="ask(2)">Why is manual QA slow?</button>
+                        <button onclick="ask(3)">Is data sharing difficult?</button>
+                        <button onclick="ask(5)">How realistic is the data?</button>
+                        <button onclick="ask(6)">Do you only work with synthetic data?</button>
+                        <button onclick="ask(7)">Can this be used beyond model training?</button>
+                        <button onclick="ask(8)">Does data leave our environment?</button>
+                        <button onclick="ask(9)">What formats do you support?</button>
+                        <button onclick="ask(10)">Can this help with edge cases?</button>
+                    </div>
+                </div>
+
+                <!-- CHAT BODY (MESSAGES) -->
+                <div class="chat-body" id="chatBody">
+                    <!-- BOT START -->
+                    <div class="chat-intro">
+                        Hello! I'm the Grit Agent. What would you like to know about our data access solutions?
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="Gritworks.js"></script>
+
+</body>
+
+</html>
+
+
