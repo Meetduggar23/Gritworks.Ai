@@ -1,0 +1,31 @@
+# .gitignore
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE / editor directories
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Node modules (if any)
+node_modules/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Build artifacts
+dist/
+build/
+
+# Media assets (optional, keep if needed)
+#videos/
+#Images/
